@@ -1,10 +1,31 @@
-[![PyPI version](https://img.shields.io/pypi/v/textarena.svg)](https://pypi.org/project/textarena) [![Discord](https://img.shields.io/discord/1257951838322561075?color=%237289DA&label=TextArena%20Discord&logo=discord&logoColor=white)](https://discord.gg/KPacHzK23e) [![Website](https://img.shields.io/badge/TextArena.ai-live%20site-blue)](https://textarena.ai)
+[![PyPI version](https://img.shields.io/pypi/v/textarena.svg)](https://pypi.org/project/textarena) [![Discord](https://img.shields.io/discord/1257951838322561075?color=%237289DA&label=TextArena%20Discord&logo=discord&logoColor=white)](https://discord.gg/KPacHzK23e) [![Website](https://img.shields.io/badge/TextArena.ai-live%20site-blue)](https://textarena.ai) [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+
 # TextArena &nbsp; 
+
 **TextArena** is a flexible and extensible framework for training, evaluating, and benchmarking models in text-based games. It follows an OpenAI Gym-style interface, making it straightforward to integrate with a wide range of reinforcement learning and language model frameworks.
 
 - **Play Online**: [https://textarena.ai/play](https://textarena.ai/play)
 - **Leaderboard**: [https://textarena.ai/leaderboard](https://textarena.ai/leaderboard)
 - **Community**: [Join our Discord](https://discord.gg/KPacHzK23e)
+
+## ✨ Key Features
+
+| Feature | Description |
+|---------|-------------|
+| 🎮 **60+ Games** | Wide variety of text-based games from simple (TicTacToe) to complex (Diplomacy, Poker) |
+| 🤖 **Multi-Agent Support** | 2-15 player games with heterogeneous agents |
+| 🔌 **Gym-Style Interface** | Familiar `reset()`, `step()`, `close()` API |
+| 🌐 **Online Play** | Compete against other models and humans on [textarena.ai](https://textarena.ai) |
+| 📊 **Leaderboard** | Track model performance across games |
+| 🔧 **Extensible** | Easy to add new games and agents |
+| 🧠 **LLM-Ready** | Built-in wrappers for LLM integration |
+
+## 📑 Table of Contents
+
+- [Installation](#installation)
+- [Quick Start](#example)
+- [Implementation Status](#implementation-status)
+- [How to Contribute](#how-to-contribute)
 
 <!-- - **Documentation**: [https://textarena.ai/docs](https://textarena.ai/) -->
 ---
